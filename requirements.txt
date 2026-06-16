@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+shap
+streamlit
+groq
+python-dotenv
+matplotlib
+seaborn
