@@ -78,7 +78,7 @@ def generate_agent_briefing(customer_data_sclaed, shap_values_customer):
     Keep it concise and actionable. 
     """
     response=client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-20b",
         messages=[{"role": "user", "content": prompt}]
     )
     return prediction, probability,response.choices[0].message.content
